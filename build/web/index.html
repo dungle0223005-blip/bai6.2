@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Murach Survey</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="logo">
+        <img src="images/murachlogo.jpg" alt="Murach Logo">
+    </div>
+
+    <div class="form-box">
+        <h1>Survey</h1>
+        <p class="intro">If you have a moment, we'd appreciate it if you would fill out this survey.</p>
+
+        <form action="survey" method="post">
+            <h2>Your information:</h2>
+            <label>First Name</label>
+            <input type="text" name="firstName" required>
+
+            <label>Last Name</label>
+            <input type="text" name="lastName" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <h2>How did you hear about us?</h2>
+            <div class="radio-group">
+                <label><input type="radio" name="heardFrom" value="Search Engine"> Search engine</label>
+                <label><input type="radio" name="heardFrom" value="Friend"> Word of mouth</label>
+                <label><input type="radio" name="heardFrom" value="Other"> Other</label>
+            </div>
+
+            <h2>Would you like to receive announcements about new CDs and special offers?</h2>
+            <label><input type="checkbox" name="wantsUpdates" value="Yes" checked> YES, I'd like that.</label>
+
+            <label>Contact me by:</label>
+            <select name="contactVia">
+                <option value="Both">Email or postal mail</option>
+                <option value="Email">Email only</option>
+                <option value="Postal Mail">Postal mail only</option>
+            </select>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
